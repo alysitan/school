@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="utf-8">
+    <title>第三篇章 ABC训练营 - 想法变色龙 情绪ABC大侦探</title>
+    <meta name="description" content="ABC训练营 - 认识情绪的密码：ABC理论">
+    <meta name="viewport" content="width=device-width,initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="full-screen" content="true">
+    <meta name="screen-orientation" content="landscape">
+    <link rel="stylesheet" href="chapter.css">
+    <link rel="stylesheet" href="chapter3.css">
+</head>
+
+<body>
+    <div id="app" class="chapter-container" data-chapter="3">
+        <!-- Animated gradient background -->
+        <div class="ch3-bg"></div>
+
+        <!-- Top navigation bar -->
+        <nav class="chapter-nav">
+            <a href="classroom.html" class="nav-back-btn" id="nav-back" title="返回课堂">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <path d="M15 18l-6-6 6-6" stroke="#555" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </a>
+            <div class="chapter-nav-info">
+                <span class="chapter-nav-number">3</span>
+                <span class="chapter-nav-title">ABC训练营</span>
+            </div>
+            <div class="chapter-nav-sub">认识情绪的密码：ABC理论</div>
+        </nav>
+
+        <!-- Step indicator -->
+        <div class="ch3-step-dots">
+            <span class="step-dot active" data-step="0"></span>
+            <span class="step-dot" data-step="1"></span>
+            <span class="step-dot" data-step="2"></span>
+            <span class="step-dot" data-step="3"></span>
+            <span class="step-dot" data-step="4"></span>
+        </div>
+
+        <!-- ========== STEP 0: Introduction ========== -->
+        <div class="ch3-step ch3-step-active" id="step-0">
+            <div class="ch3-intro-title">
+                <div class="ch3-intro-badge">发现情绪的秘密密码</div>
+                <div class="ch3-intro-abc">
+                    <span class="ch3-letter ch3-letter-a">A</span>
+                    <span class="ch3-letter ch3-letter-b">B</span>
+                    <span class="ch3-letter ch3-letter-c">C</span>
+                </div>
+                <p class="ch3-intro-sub">点击下方按钮，开始探索吧!</p>
+            </div>
+        </div>
+
+        <!-- ========== STEP 1: A = 事件/事实 ========== -->
+        <div class="ch3-step" id="step-1">
+            <div class="ch3-abc-stage">
+                <div class="ch3-card ch3-card-a ch3-anim-target">
+                    <div class="ch3-card-letter">A</div>
+                    <div class="ch3-card-title">事件 / 事实</div>
+                    <div class="ch3-card-en">Activating Event</div>
+                    <div class="ch3-card-divider"></div>
+                    <div class="ch3-card-desc">生活中发生的事情</div>
+                    <div class="ch3-card-example">
+                        <div class="ch3-example-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 15l-4-4 1.41-1.41L11 14.17l6.59-6.59L19 9l-8 8z" fill="#4caf84"/></svg>
+                        </div>
+                        <span>例如：小明被老师点名回答问题</span>
+                    </div>
+                </div>
+                <div class="ch3-narration ch3-anim-target" style="--delay: 0.5s">
+                    <p>A 代表 <strong>发生的事情</strong>，也就是事实。</p>
+                    <p>这是客观存在的，每个人遇到的是同一件事。</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========== STEP 2: B = 想法与信念 ========== -->
+        <div class="ch3-step" id="step-2">
+            <div class="ch3-abc-stage">
+                <div class="ch3-card ch3-card-b ch3-anim-target">
+                    <div class="ch3-card-letter">B</div>
+                    <div class="ch3-card-title">想法与信念</div>
+                    <div class="ch3-card-en">Belief</div>
+                    <div class="ch3-card-divider"></div>
+                    <div class="ch3-card-desc">你怎么看待这件事</div>
+                    <div class="ch3-card-example">
+                        <div class="ch3-example-label positive">积极想法</div>
+                        <span>"没关系，下次认真准备就好"</span>
+                    </div>
+                    <div class="ch3-card-example">
+                        <div class="ch3-example-label negative">消极想法</div>
+                        <span>"完了，同学们一定在笑话我"</span>
+                    </div>
+                </div>
+                <div class="ch3-narration ch3-anim-target" style="--delay: 0.5s">
+                    <p>B 代表你的 <strong>想法和信念</strong>。</p>
+                    <p>同样的事，不同的人会有<strong>不同的想法</strong>，</p>
+                    <p>这才是关键!</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========== STEP 3: C = 情绪和行为结果 ========== -->
+        <div class="ch3-step" id="step-3">
+            <div class="ch3-abc-stage">
+                <div class="ch3-card ch3-card-c ch3-anim-target">
+                    <div class="ch3-card-letter">C</div>
+                    <div class="ch3-card-title">情绪和行为结果</div>
+                    <div class="ch3-card-en">Consequence</div>
+                    <div class="ch3-card-divider"></div>
+                    <div class="ch3-card-desc">你的感受和行动</div>
+                    <div class="ch3-card-example">
+                        <div class="ch3-example-label positive">积极结果</div>
+                        <span>心情平静，继续努力学习</span>
+                    </div>
+                    <div class="ch3-card-example">
+                        <div class="ch3-example-label negative">消极结果</div>
+                        <span>感到难过、害怕，不敢举手</span>
+                    </div>
+                </div>
+                <div class="ch3-narration ch3-anim-target" style="--delay: 0.5s">
+                    <p>C 代表 <strong>情绪和行为结果</strong>。</p>
+                    <p>不同的想法(B)会带来不同的结果(C)。</p>
+                    <p>改变想法，就能改变感受!</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========== STEP 4: Full ABC Flow ========== -->
+        <div class="ch3-step" id="step-4">
+            <div class="ch3-full-flow">
+                <div class="ch3-flow-title ch3-anim-target">所以，情绪ABC的秘密是 ——</div>
+                <div class="ch3-flow-row">
+                    <div class="ch3-flow-node ch3-flow-a ch3-anim-target" style="--delay: 0.3s">
+                        <div class="ch3-flow-letter">A</div>
+                        <div class="ch3-flow-label">事件/事实</div>
+                    </div>
+                    <div class="ch3-flow-arrow ch3-anim-target" style="--delay: 0.5s">
+                        <svg width="50" height="24" viewBox="0 0 50 24"><path d="M2 12h40M36 6l8 6-8 6" stroke="#aaa" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </div>
+                    <div class="ch3-flow-node ch3-flow-b ch3-anim-target" style="--delay: 0.7s">
+                        <div class="ch3-flow-letter">B</div>
+                        <div class="ch3-flow-label">想法与信念</div>
+                        <div class="ch3-flow-key">关键!</div>
+                    </div>
+                    <div class="ch3-flow-arrow ch3-anim-target" style="--delay: 0.9s">
+                        <svg width="50" height="24" viewBox="0 0 50 24"><path d="M2 12h40M36 6l8 6-8 6" stroke="#aaa" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </div>
+                    <div class="ch3-flow-node ch3-flow-c ch3-anim-target" style="--delay: 1.1s">
+                        <div class="ch3-flow-letter">C</div>
+                        <div class="ch3-flow-label">情绪与行为</div>
+                    </div>
+                </div>
+                <div class="ch3-flow-conclusion ch3-anim-target" style="--delay: 1.4s">
+                    <p>决定我们情绪的，不是事情本身，而是我们对事情的<strong>看法</strong>!</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Click to advance button -->
+        <div class="ch3-advance-area">
+            <button class="ch3-advance-btn" id="btn-advance">
+                <span class="ch3-advance-text" id="advance-text">开始探索</span>
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                    <path d="M9 6l6 6-6 6" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </button>
+        </div>
+
+        <!-- Page navigation -->
+        <div class="chapter-page-nav">
+            <button class="page-nav-btn page-nav-prev" id="btn-prev" onclick="window.location.href='chapter2.html'">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                    <path d="M15 6l-6 6 6 6" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </button>
+            <button class="page-nav-btn page-nav-next" id="btn-next" onclick="window.location.href='chapter4.html'" style="display:none">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                    <path d="M9 6l6 6-6 6" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </button>
+        </div>
+    </div>
+
+    <script>
+    (function() {
+        var currentStep = 0;
+        var totalSteps = 5;
+        var advanceBtn = document.getElementById('btn-advance');
+        var advanceText = document.getElementById('advance-text');
+        var nextBtn = document.getElementById('btn-next');
+        var dots = document.querySelectorAll('.step-dot');
+
+        function showStep(n) {
+            // Hide all steps
+            document.querySelectorAll('.ch3-step').forEach(function(el) {
+                el.classList.remove('ch3-step-active');
+            });
+            // Show target step
+            var target = document.getElementById('step-' + n);
+            if (target) {
+                target.classList.add('ch3-step-active');
+                // Re-trigger animations
+                target.querySelectorAll('.ch3-anim-target').forEach(function(el) {
+                    el.classList.remove('ch3-animated');
+                    void el.offsetWidth; // force reflow
+                    el.classList.add('ch3-animated');
+                });
+            }
+            // Update dots
+            dots.forEach(function(dot, i) {
+                dot.classList.toggle('active', i === n);
+            });
+            // Update button text
+            if (n === 0) {
+                advanceText.textContent = '开始探索';
+            } else if (n < totalSteps - 1) {
+                advanceText.textContent = '下一步';
+            } else {
+                advanceText.textContent = '完成';
+            }
+            // Show next chapter button on last step
+            if (n === totalSteps - 1) {
+                nextBtn.style.display = '';
+            }
+        }
+
+        advanceBtn.addEventListener('click', function() {
+            if (currentStep < totalSteps - 1) {
+                currentStep++;
+                showStep(currentStep);
+            } else {
+                window.location.href = 'chapter4.html';
+            }
+        });
+
+        // Keyboard support
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'ArrowRight' || e.key === ' ') {
+                e.preventDefault();
+                advanceBtn.click();
+            }
+            if (e.key === 'ArrowLeft' && currentStep > 0) {
+                currentStep--;
+                showStep(currentStep);
+            }
+        });
+
+        // Initialize
+        showStep(0);
+    })();
+    </script>
+</body>
+
+</html>

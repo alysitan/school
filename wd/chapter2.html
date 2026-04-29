@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="utf-8">
+    <title>第二篇章 情境破案 - 想法变色龙 情绪ABC大侦探</title>
+    <meta name="description" content="情境破案 - 同一事件，不同想法，不同结果">
+    <meta name="viewport" content="width=device-width,initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="full-screen" content="true">
+    <meta name="screen-orientation" content="landscape">
+    <link rel="stylesheet" href="chapter.css">
+    <style>
+        .ch2-main {
+            position: relative;
+            z-index: 5;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            height: calc(100% - 6vh);
+            padding: 0 4vw;
+            gap: 1.5vh;
+            justify-content: flex-start;
+            padding-top: 1vh;
+        }
+
+        .ch2-content-img-wrapper {
+            border-radius: 18px;
+            animation: contentPopIn 0.8s cubic-bezier(0.34, 1.56, 0.64, 1) 0.3s both;
+        }
+
+        .ch2-content-img {
+            max-height: 52vh;
+            max-width: 34vw;
+            border-radius: 18px;
+            display: block;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15), 0 2px 8px rgba(0, 0, 0, 0.08);
+            border: 2.5px solid rgba(255, 255, 255, 0.5);
+        }
+
+        /* Emotion tags */
+        .ch2-emotions-row {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 1vw;
+            flex-wrap: wrap;
+            animation: fadeInUp 0.5s ease-out 0.8s both;
+        }
+
+        .ch2-emotion-tag {
+            padding: 0.6vh 1.8vw;
+            border-radius: 50px;
+            font-size: clamp(14px, 1.4vw, 20px);
+            font-weight: 600;
+            border: 2px solid;
+            cursor: pointer;
+            transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+
+        .tag-green { background: linear-gradient(135deg, #e8f5e9, #c8e6c9); border-color: #a5d6a7; color: #2e7d32; }
+        .tag-orange { background: linear-gradient(135deg, #fff3e0, #ffe0b2); border-color: #ffcc80; color: #e65100; }
+        .tag-pink { background: linear-gradient(135deg, #fce4ec, #f8bbd0); border-color: #f48fb1; color: #c2185b; }
+        .tag-purple { background: linear-gradient(135deg, #ede7f6, #d1c4e9); border-color: #b39ddb; color: #4527a0; }
+        .tag-gray { background: linear-gradient(135deg, #f5f5f5, #e0e0e0); border-color: #bdbdbd; color: #757575; cursor: default; letter-spacing: 0.2em; }
+
+        .ch2-emotion-tag:not(.tag-gray):hover {
+            transform: scale(1.1) translateY(-3px);
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+        }
+
+        /* Reflection question */
+        .ch2-question-bar {
+            background: linear-gradient(135deg, #fff3cc, #ffe082);
+            border: 2.5px solid #ffd54f;
+            border-radius: 20px;
+            padding: 1.2vh 3vw;
+            box-shadow: 0 4px 14px rgba(255, 193, 7, 0.15);
+            animation: fadeInUp 0.5s ease-out 1s both;
+        }
+
+        .ch2-question-bar p {
+            font-size: clamp(15px, 1.6vw, 24px);
+            font-weight: 700;
+            color: #bf360c;
+            letter-spacing: 0.05em;
+        }
+
+        @keyframes contentPopIn {
+            0% { opacity: 0; transform: scale(0.6) translateY(20px); }
+            60% { opacity: 1; transform: scale(1.03) translateY(-3px); }
+            100% { opacity: 1; transform: scale(1) translateY(0); }
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(15px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @media screen and (orientation: landscape) {
+            .ch2-content-img {
+                max-height: 54vh;
+                max-width: 30vw;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div id="app" class="chapter-container" data-chapter="2">
+        <!-- Full-screen background image -->
+        <div class="chapter-bg">
+            <img src="assets/chapter2_bg.png" alt="背景" class="chapter-bg-img">
+        </div>
+
+        <!-- Top navigation bar -->
+        <nav class="chapter-nav">
+            <a href="classroom.html" class="nav-back-btn" id="nav-back" title="返回课堂" aria-label="返回课堂">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <path d="M15 18l-6-6 6-6" stroke="#555" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </a>
+            <div class="chapter-nav-info">
+                <span class="chapter-nav-number">2</span>
+                <span class="chapter-nav-title">情境破案</span>
+            </div>
+            <div class="chapter-nav-sub">同一事件，不同想法，不同结果</div>
+        </nav>
+
+        <!-- Main content - image + text below -->
+        <div class="ch2-main">
+            <div class="ch2-content-img-wrapper">
+                <img src="assets/chapter2_content.jpg" alt="案情重演" class="ch2-content-img">
+            </div>
+
+            <!-- Emotion tags row -->
+            <div class="ch2-emotions-row">
+                <span class="ch2-emotion-tag tag-green">平静</span>
+                <span class="ch2-emotion-tag tag-orange">不开心</span>
+                <span class="ch2-emotion-tag tag-pink">不好意思</span>
+                <span class="ch2-emotion-tag tag-purple">羞愧</span>
+                <span class="ch2-emotion-tag tag-gray">......</span>
+            </div>
+
+            <!-- Reflection question -->
+            <div class="ch2-question-bar">
+                <p>为什么相同的事情有不同的情绪和感受呢？</p>
+            </div>
+        </div>
+
+        <!-- Page navigation -->
+        <div class="chapter-page-nav">
+            <button class="page-nav-btn page-nav-prev" id="btn-prev" onclick="window.location.href='chapter1.html'">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                    <path d="M15 6l-6 6 6 6" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </button>
+            <button class="page-nav-btn page-nav-next" id="btn-next" onclick="window.location.href='chapter3.html'">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                    <path d="M9 6l6 6-6 6" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </button>
+        </div>
+    </div>
+
+    <script src="chapter.js"></script>
+</body>
+
+</html>

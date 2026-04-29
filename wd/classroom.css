@@ -1,0 +1,260 @@
+/* ============================================
+   走进课堂 - 章节导航页面样式
+   ============================================ */
+
+/* ---------- Top Navigation ---------- */
+.top-nav {
+    position: relative;
+    z-index: 5;
+    display: flex;
+    align-items: center;
+    padding: 2vh 3vw;
+    gap: 1.5vw;
+}
+
+.nav-home-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(6px);
+    border: 1.5px solid rgba(0, 0, 0, 0.08);
+    text-decoration: none;
+    transition: all 0.25s ease;
+}
+
+.nav-home-btn:hover {
+    background: rgba(255, 255, 255, 0.95);
+    transform: scale(1.08);
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+}
+
+.nav-title {
+    display: flex;
+    align-items: baseline;
+    gap: 0.8vw;
+}
+
+.nav-title-small {
+    font-size: clamp(13px, 1.3vw, 18px);
+    font-weight: 500;
+    color: #8a6ca8;
+    letter-spacing: 0.1em;
+}
+
+.nav-title-divider {
+    color: #c4a4d8;
+    font-weight: 300;
+    font-size: clamp(14px, 1.4vw, 20px);
+}
+
+.nav-title-main {
+    font-size: clamp(15px, 1.5vw, 22px);
+    font-weight: 700;
+    color: #3a3a3a;
+    letter-spacing: 0.08em;
+}
+
+/* ---------- Classroom Content ---------- */
+.classroom-content {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: calc(100% - 8vh);
+    padding: 0 5vw 10vh;
+}
+
+/* ---------- Chapter Grid ---------- */
+.chapter-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, auto);
+    gap: 2.2vh 2vw;
+    max-width: 1200px;
+    width: 100%;
+}
+
+/* ---------- Chapter Card ---------- */
+.chapter-card {
+    display: flex;
+    align-items: center;
+    gap: 1.2vw;
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(8px);
+    border: 1.5px solid rgba(255, 255, 255, 0.9);
+    border-radius: 16px;
+    padding: 2.5vh 1.5vw;
+    text-decoration: none;
+    color: inherit;
+    cursor: pointer;
+    transition: all 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
+    animation: chapterSlideIn 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) var(--delay) both;
+    position: relative;
+    overflow: hidden;
+}
+
+.chapter-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, #c4a4d8, #7bb8e0, #f9c74f);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    border-radius: 16px 16px 0 0;
+}
+
+.chapter-card:hover::before {
+    opacity: 1;
+}
+
+.chapter-card:hover {
+    transform: translateY(-6px) scale(1.02);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.1);
+    background: rgba(255, 255, 255, 0.95);
+}
+
+.chapter-card:active {
+    transform: translateY(-2px) scale(0.98);
+}
+
+@keyframes chapterSlideIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px) scale(0.95);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* ---------- Chapter Number ---------- */
+.chapter-number {
+    flex-shrink: 0;
+    width: clamp(36px, 3.5vw, 52px);
+    height: clamp(36px, 3.5vw, 52px);
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: clamp(16px, 1.8vw, 26px);
+    font-weight: 900;
+    color: #fff;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.15);
+}
+
+/* Color coding per chapter */
+#chapter-1 .chapter-number {
+    background: linear-gradient(145deg, #7ec8e3, #5fa8d3);
+    box-shadow: 0 3px 8px rgba(95, 168, 211, 0.35);
+}
+
+#chapter-2 .chapter-number {
+    background: linear-gradient(145deg, #f9c74f, #f4a834);
+    box-shadow: 0 3px 8px rgba(244, 168, 52, 0.35);
+}
+
+#chapter-3 .chapter-number {
+    background: linear-gradient(145deg, #e07a5f, #d35f3e);
+    box-shadow: 0 3px 8px rgba(211, 95, 62, 0.35);
+}
+
+#chapter-4 .chapter-number {
+    background: linear-gradient(145deg, #81b29a, #5f9a7e);
+    box-shadow: 0 3px 8px rgba(95, 154, 126, 0.35);
+}
+
+#chapter-5 .chapter-number {
+    background: linear-gradient(145deg, #b185c9, #9467ab);
+    box-shadow: 0 3px 8px rgba(148, 103, 171, 0.35);
+}
+
+#chapter-6 .chapter-number {
+    background: linear-gradient(145deg, #f28482, #e0605e);
+    box-shadow: 0 3px 8px rgba(224, 96, 94, 0.35);
+}
+
+/* ---------- Chapter Body ---------- */
+.chapter-body {
+    flex: 1;
+    min-width: 0;
+}
+
+.chapter-title {
+    font-size: clamp(14px, 1.5vw, 20px);
+    font-weight: 700;
+    color: #2d2d2d;
+    margin-bottom: 0.3vh;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.chapter-desc {
+    font-size: clamp(11px, 1.1vw, 15px);
+    font-weight: 400;
+    color: #888;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    line-height: 1.5;
+}
+
+/* ---------- Chapter Arrow ---------- */
+.chapter-arrow {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ccc;
+    transition: all 0.3s ease;
+}
+
+.chapter-card:hover .chapter-arrow {
+    color: #888;
+    transform: translateX(4px);
+}
+
+/* ---------- Responsive ---------- */
+@media screen and (max-width: 900px) {
+    .chapter-grid {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(3, auto);
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .chapter-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .classroom-content {
+        padding: 0 4vw 15vh;
+        overflow-y: auto;
+    }
+}
+
+@media screen and (orientation: landscape) and (max-height: 500px) {
+    .chapter-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1.2vh 1.5vw;
+    }
+
+    .chapter-card {
+        padding: 1.5vh 1.2vw;
+    }
+
+    .classroom-content {
+        padding: 0 3vw 6vh;
+    }
+}

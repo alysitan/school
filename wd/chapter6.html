@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="utf-8">
+    <title>第六篇章 家庭作业 - 想法变色龙 情绪ABC大侦探</title>
+    <meta name="description" content="家庭作业 - 把ABC用在生活中">
+    <meta name="viewport" content="width=device-width,initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="full-screen" content="true">
+    <meta name="screen-orientation" content="landscape">
+    <link rel="stylesheet" href="chapter.css">
+    <style>
+        .ch-bg { position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: 0; }
+        .ch-bg img { width: 100%; height: 100%; object-fit: cover; display: block; }
+        .ch-placeholder {
+            position: relative; z-index: 5;
+            display: flex; align-items: center; justify-content: center;
+            width: 100%; height: calc(100% - 8vh);
+            padding: 2vh 4vw;
+        }
+        .ch-placeholder-text {
+            font-size: clamp(20px, 2.5vw, 36px);
+            font-weight: 700; color: rgba(0,0,0,0.15);
+            letter-spacing: 0.1em;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="app" class="chapter-container" data-chapter="6">
+        <div class="ch-bg"><img src="assets/chapter6_bg.png" alt="背景"></div>
+
+        <nav class="chapter-nav">
+            <a href="classroom.html" class="nav-back-btn" id="nav-back" title="返回课堂">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <path d="M15 18l-6-6 6-6" stroke="#555" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </a>
+            <div class="chapter-nav-info">
+                <span class="chapter-nav-number">6</span>
+                <span class="chapter-nav-title">家庭作业</span>
+            </div>
+            <div class="chapter-nav-sub">把ABC用在生活中，记录每天的小烦恼!</div>
+        </nav>
+
+        <div class="ch-placeholder">
+            <p class="ch-placeholder-text">内容待填写</p>
+        </div>
+
+        <div class="chapter-page-nav">
+            <button class="page-nav-btn page-nav-prev" id="btn-prev" onclick="window.location.href='chapter5.html'">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                    <path d="M15 6l-6 6 6 6" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </button>
+            <button class="page-nav-btn page-nav-next" id="btn-next" onclick="window.location.href='index.html'">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                    <path d="M9 6l6 6-6 6" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </button>
+        </div>
+    </div>
+    <script src="chapter.js"></script>
+</body>
+
+</html>

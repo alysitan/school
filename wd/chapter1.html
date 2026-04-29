@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="utf-8">
+    <title>第一篇章 前奏/导入 - 想法变色龙 情绪ABC大侦探</title>
+    <meta name="description" content="前奏/导入 - 同一事物，不同人有不同看法">
+    <meta name="viewport" content="width=device-width,initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="full-screen" content="true">
+    <meta name="screen-orientation" content="landscape">
+    <link rel="stylesheet" href="chapter.css">
+</head>
+
+<body>
+    <div id="app" class="chapter-container">
+        <!-- Full-screen background image -->
+        <div class="chapter-bg">
+            <img src="assets/chapter1_bg.png" alt="背景" class="chapter-bg-img">
+        </div>
+
+        <!-- Top navigation bar -->
+        <nav class="chapter-nav">
+            <a href="classroom.html" class="nav-back-btn" id="nav-back" title="返回课堂" aria-label="返回课堂">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <path d="M15 18l-6-6 6-6" stroke="#555" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </a>
+            <div class="chapter-nav-info">
+                <span class="chapter-nav-number">1</span>
+                <span class="chapter-nav-title">前奏 / 导入</span>
+            </div>
+            <div class="chapter-nav-sub">同一事物，不同人有不同看法</div>
+        </nav>
+
+        <!-- Main content area (inside the white cloud area of the background) -->
+        <div class="chapter-main">
+            <!-- Question prompt -->
+            <div class="chapter-question-block">
+                <div class="question-bubble">
+                    <p class="question-text">你看到的是什么呢？</p>
+                </div>
+            </div>
+
+            <!-- Illusion images area -->
+            <div class="illusion-area illusion-dual">
+                <div class="illusion-card" id="illusion-image-1">
+                    <div class="illusion-image-wrapper">
+                        <img src="assets/illusion1.jpg" alt="视错觉图1" class="illusion-img">
+                    </div>
+                    <p class="illusion-caption">你看到了什么？</p>
+                </div>
+                <div class="illusion-card" id="illusion-image-2">
+                    <div class="illusion-image-wrapper">
+                        <img src="assets/illusion2.png" alt="视错觉图2" class="illusion-img">
+                    </div>
+                    <p class="illusion-caption">你又看到了什么？</p>
+                </div>
+            </div>
+
+            <!-- Guiding text -->
+            <div class="guide-text-block">
+                <p class="guide-text">你看到了什么？问问旁边人看到了什么，</p>
+                <p class="guide-text guide-text-highlight">为什么同一幅图有不同的答案？</p>
+            </div>
+        </div>
+
+        <!-- Page navigation (bottom) -->
+        <div class="chapter-page-nav">
+            <button class="page-nav-btn page-nav-next" id="btn-next" onclick="window.location.href='chapter2.html'">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                    <path d="M9 6l6 6-6 6" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </button>
+        </div>
+    </div>
+
+    <script src="chapter.js"></script>
+</body>
+
+</html>
